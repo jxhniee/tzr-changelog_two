@@ -1,5 +1,149 @@
 [
   {
+    "version": "26.7.0",
+    "date": "2026-12-11",
+    "title": "The Barca Update",
+    "content": [
+      {
+        "header": "New Content & Features",
+        "items": [
+          {
+            "Divergence Part 2 has finally been released, now named the  Continuation War (1862). The new storyline chapter introduces **11 new badges,** additionally:": [
+              "Enemies!",
+              "New Characters!",
+              "New Soundtracks!",
+              "Story Branches, with unique endings!"
+            ]
+          },
+          "A new hero... Zath (HERO)! Only available for Part 2 of Divergence",
+          "You can now see what modifier has been applied in-game",
+          "On December 1st, a new lobby makeover will appear as it is going to be the time of the month! **CHRISTMAS**!!!"
+        ]
+      },
+      {
+        "header": "NPC Adjustments:",
+        "items": [
+          "Buffed vindictahn on IMP and higher by giving him some more abilities",
+          "Dark Practicioner's endfall damage increased by 60%"
+        ]
+      },
+      {
+        "header": "General Adjustments",
+        "items": [
+          "Reduced effect of low health on teleporting",
+          "Reduced teleport cooldown to 45s",
+          "Doubled range effects of Unconquerable",
+          {
+            "Countryside has been updated:": [
+              "Added a new spawn for vehicles to ease up the congestion of the middle spawn of tanks (addtionally added a new spawn point)",
+              "Heli's will no longer TP to the base",
+              "Mines will now do 2x more damage after Wave 8",
+              "Added 2 more sandbags",
+              "Fixed Invisible walls bypass"
+            ]
+          }
+        ]
+      },
+      {
+        "header": "Hero Adjustments:",
+        "items": [
+          {
+            "Dark Champion": [
+              "Lifetime State Pension",
+              "5k HP Boost -> +4k HP at the end of each wave",
+              "+50% HP Regen while at base instead of a flat heal rate",
+              "+20% WalkSpeed",
+              "Combat Augments",
+              "Price: 2000 -> 3000",
+              "+10k HP -> +15k HP",
+              "Immortal Buddies",
+              "Price: 2500 -> 5000",
+              "+10k HP -> +20k HP"
+            ]
+          },
+          {
+            "Lion Ace": [
+              "Armor Addon",
+              "Price: 2500 -> 3500",
+              "+10% Vehicle HP (permanent)",
+              "Ultratech Equipment",
+              "Price: 2000 -> 3000",
+              "+10% Vehicle HP (permanent)"
+            ]
+          },
+          {
+            "Sky Terror": [
+              "Battlefield Repairs",
+              "Price: 1500 -> 2500",
+              "Now gives a +5k HP boost"
+            ]
+          },
+          {
+            "Emigna": [
+              "Ascent of the Phoenix",
+              "Price: 4000 -> 5000",
+              "+10k HP -> +20k HP",
+              "+15% -> +20% permanent NPC stats",
+              "The Last Dymmteros",
+              "+40k HP -> +30k HP",
+              "+30% NPC stats after death instead of +15%/"
+            ]
+          }
+        ]
+      },
+      {
+        "header": "Ranged Adjustments",
+        "items": [
+          {
+            "Disposable AT Support": [
+              "Weight: 10 -> 0",
+              "Disables DATL reload if you do not have enough armor"
+            ]
+          },
+          {
+            "Assault Breacher Rig": [
+              "DATL Recharge Speed: +10% -> +25% recharge speed"
+            ]
+          },
+          {
+            "M72": [
+              "Price: 2000 -> 1500",
+              "Weight: 0 -> 15"
+            ]
+          },
+          {
+            "AT-4 EMP": [
+              "Price: 3500 -> 3000",
+              "Weight: 10 -> 30"
+            ]
+          },
+          {
+            "AT-4": [
+              "Price: 4500 -> 4000",
+              "Weight: 10 -> 40"
+            ]
+          },
+          {
+            "Panzerfaust 3 DATL": [
+              "Price: 7000 -> 6000",
+              "Weight: 40 -> 60"
+            ]
+          }
+        ]
+      },
+      {
+        "header": "Bug Fixes",
+        "items": [
+          "Fixed some common warnings in console",
+          "Slightly improved load time",
+          "removed spam ping cooldown on solos",
+          "Fixed Notification Text erroring, which breaks the entire local script"
+        ]
+      }
+    ],
+    "dev_comment": "Are you ready for a historic update, an update on the largest possible scale since our re-release and one of THE biggest in TZR's lifetime??!"
+  },
+  {
     "version": "26.6.0",
     "date": "2026-11-27",
     "title": "The Scipio Update",
